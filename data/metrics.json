@@ -1,36 +1,9 @@
 {
-  "updated": "2026-12-04T06:15:11.630Z",
-  "website": {
-    "visitors_7d": 7,
-    "visitors_30d": 58,
-    "pageviews_7d": 7,
-    "pageviews_30d": 58,
-    "top_pages": [
-      {
-        "path": "/",
-        "visitors": 46
-      },
-      {
-        "path": "/NFC_Button",
-        "visitors": 5
-      },
-      {
-        "path": "/impressum.html",
-        "visitors": 2
-      },
-      {
-        "path": "/delete-account",
-        "visitors": 1
-      },
-      {
-        "path": "/?error=invalid_request&error_code=bad_oauth_state&error_description=OAuth+state+has+expired",
-        "visitors": 1
-      }
-    ]
-  },
+  "updated": "2026-12-05T06:13:42.307Z",
+  "website": null,
   "appstore": {
-    "downloads_7d": 7,
-    "downloads_30d": 66,
+    "downloads_7d": 10,
+    "downloads_30d": 65,
     "rating": 5,
     "rating_count": 2,
     "new_reviews_7d": 0,
