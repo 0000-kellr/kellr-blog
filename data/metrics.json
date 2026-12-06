@@ -1,9 +1,36 @@
 {
-  "updated": "2026-12-05T06:13:42.307Z",
-  "website": null,
+  "updated": "2026-12-06T06:13:39.746Z",
+  "website": {
+    "visitors_7d": 19,
+    "visitors_30d": 63,
+    "pageviews_7d": 19,
+    "pageviews_30d": 63,
+    "top_pages": [
+      {
+        "path": "/",
+        "visitors": 48
+      },
+      {
+        "path": "/roadmap.html",
+        "visitors": 3
+      },
+      {
+        "path": "/privacy",
+        "visitors": 3
+      },
+      {
+        "path": "/impressum.html",
+        "visitors": 3
+      },
+      {
+        "path": "/terms",
+        "visitors": 2
+      }
+    ]
+  },
   "appstore": {
-    "downloads_7d": 10,
-    "downloads_30d": 65,
+    "downloads_7d": 12,
+    "downloads_30d": 62,
     "rating": 5,
     "rating_count": 2,
     "new_reviews_7d": 0,
