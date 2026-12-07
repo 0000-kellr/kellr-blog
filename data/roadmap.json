@@ -1,5 +1,14 @@
 [
   {
+    "number": 248,
+    "title": "Google Play: abgekündigtes Feld latestOrderId ersetzen (Kauf-ID der Abo-Zeile)",
+    "labels": [],
+    "created_at": "2026-12-07T06:10:49Z",
+    "updated_at": "2026-12-07T06:10:49Z",
+    "url": "https://github.com/0000-kellr/kellr/issues/248",
+    "state": "open"
+  },
+  {
     "number": 219,
     "title": "Mehrstueck-Angebote (Tray/6er/12er) als eigener Preistyp",
     "labels": [],
