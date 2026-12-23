@@ -1,5 +1,14 @@
 [
   {
+    "number": 254,
+    "title": "[Thanos] ❌ Push-Aktion und Siri umgehen Pro-Limit der Einkaufsliste (kein Server-Limit)",
+    "labels": [],
+    "created_at": "2026-12-23T05:10:07Z",
+    "updated_at": "2026-12-23T05:10:07Z",
+    "url": "https://github.com/0000-kellr/kellr/issues/254",
+    "state": "open"
+  },
+  {
     "number": 249,
     "title": "Push-Functions (send-*) ohne Aufruferprüfung absichern",
     "labels": [],
