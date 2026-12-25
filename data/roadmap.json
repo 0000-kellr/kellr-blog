@@ -1,5 +1,14 @@
 [
   {
+    "number": 256,
+    "title": "⚠ Community-Meilensteine: Einlösung des NFC-Rabatts nicht freigeschaltet",
+    "labels": [],
+    "created_at": "2026-12-25T18:16:35Z",
+    "updated_at": "2026-12-25T18:16:35Z",
+    "url": "https://github.com/0000-kellr/kellr/issues/256",
+    "state": "open"
+  },
+  {
     "number": 254,
     "title": "[Thanos] ❌ Push-Aktion und Siri umgehen Pro-Limit der Einkaufsliste (kein Server-Limit)",
     "labels": [],
