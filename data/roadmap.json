@@ -1,5 +1,14 @@
 [
   {
+    "number": 260,
+    "title": "fix(paywall): doppelter Schließen-Button in der Paywall",
+    "labels": [],
+    "created_at": "2026-12-26T15:59:45Z",
+    "updated_at": "2026-12-26T15:59:45Z",
+    "url": "https://github.com/0000-kellr/kellr/issues/260",
+    "state": "open"
+  },
+  {
     "number": 257,
     "title": "⚠ „Abhaken mit Einlagern“ und NFC-Chips (Pro) prüft der Server nicht",
     "labels": [],
