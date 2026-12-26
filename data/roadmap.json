@@ -1,5 +1,14 @@
 [
   {
+    "number": 269,
+    "title": "[Thanos] ⚠️ CodeQL Swift-Analyse schlägt seit 19.11. fehl, Swift-Code ungescannt",
+    "labels": [],
+    "created_at": "2026-12-26T20:48:34Z",
+    "updated_at": "2026-12-26T20:48:34Z",
+    "url": "https://github.com/0000-kellr/kellr/issues/269",
+    "state": "open"
+  },
+  {
     "number": 257,
     "title": "⚠ „Abhaken mit Einlagern“ und NFC-Chips (Pro) prüft der Server nicht",
     "labels": [],
