@@ -1,14 +1,5 @@
 [
   {
-    "number": 264,
-    "title": "[Thanos] 💡 IntroContent.generated.swift nicht mit gen_intro.py erzeugt",
-    "labels": [],
-    "created_at": "2026-12-26T16:26:55Z",
-    "updated_at": "2026-12-26T16:26:55Z",
-    "url": "https://github.com/0000-kellr/kellr/issues/264",
-    "state": "open"
-  },
-  {
     "number": 263,
     "title": "[Thanos] ⚠️ Intro nochmal ansehen startet vermutlich nicht aus dem Einstellungen-Sheet",
     "labels": [],
