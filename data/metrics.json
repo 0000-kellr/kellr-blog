@@ -1,9 +1,36 @@
 {
-  "updated": "2026-12-25T06:13:58.617Z",
-  "website": null,
+  "updated": "2026-12-26T06:12:21.159Z",
+  "website": {
+    "visitors_7d": 5,
+    "visitors_30d": 32,
+    "pageviews_7d": 5,
+    "pageviews_30d": 32,
+    "top_pages": [
+      {
+        "path": "/",
+        "visitors": 24
+      },
+      {
+        "path": "/roadmap.html",
+        "visitors": 2
+      },
+      {
+        "path": "/privacy",
+        "visitors": 2
+      },
+      {
+        "path": "/terms",
+        "visitors": 1
+      },
+      {
+        "path": "/NFC_Button",
+        "visitors": 1
+      }
+    ]
+  },
   "appstore": {
-    "downloads_7d": 9,
-    "downloads_30d": 56,
+    "downloads_7d": 12,
+    "downloads_30d": 55,
     "rating": 5,
     "rating_count": 2,
     "new_reviews_7d": 0,
